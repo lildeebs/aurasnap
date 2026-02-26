@@ -1,0 +1,157 @@
+[
+  {
+    "name": "Rose quartz",
+    "shortDescription": "Love, self-love, relationships, emotional healing, compassion",
+    "auraColor": "Pink",
+    "love": 5,
+    "wealth": 1,
+    "career": 2,
+    "protection": 1,
+    "intuitionSpirit": 3,
+    "clarityFocus": 2
+  },
+  {
+    "name": "Clear quartz",
+    "shortDescription": "Clarity, focus, amplifying intentions, energy, general purpose",
+    "love": 2,
+    "wealth": 3,
+    "career": 4,
+    "protection": 2,
+    "intuitionSpirit": 4,
+    "clarityFocus": 5
+  },
+  {
+    "name": "Amethyst",
+    "shortDescription": "Calm, intuition, spiritual growth, sleep, stress relief",
+    "auraColor": "Purple",
+    "love": 3,
+    "wealth": 2,
+    "career": 2,
+    "protection": 3,
+    "intuitionSpirit": 5,
+    "clarityFocus": 4
+  },
+  {
+    "name": "Citrine",
+    "shortDescription": "Wealth, abundance, success, confidence, optimism",
+    "auraColor": "Orange",
+    "love": 2,
+    "wealth": 5,
+    "career": 5,
+    "protection": 1,
+    "intuitionSpirit": 2,
+    "clarityFocus": 3
+  },
+  {
+    "name": "Green aventurine",
+    "shortDescription": "Luck, prosperity, growth, opportunity, heart opening",
+    "auraColor": "Green",
+    "love": 3,
+    "wealth": 5,
+    "career": 4,
+    "protection": 2,
+    "intuitionSpirit": 2,
+    "clarityFocus": 3
+  },
+  {
+    "name": "Black tourmaline",
+    "shortDescription": "Protection, grounding, blocking negativity, EMF",
+    "auraColor": "Indigo",
+    "love": 1,
+    "wealth": 2,
+    "career": 2,
+    "protection": 5,
+    "intuitionSpirit": 2,
+    "clarityFocus": 2
+  },
+  {
+    "name": "Lapis lazuli",
+    "shortDescription": "Truth, wisdom, communication, third eye, self-expression",
+    "love": 2,
+    "wealth": 2,
+    "career": 4,
+    "protection": 3,
+    "intuitionSpirit": 5,
+    "clarityFocus": 3
+  },
+  {
+    "name": "Carnelian",
+    "shortDescription": "Courage, motivation, creativity, career, vitality",
+    "love": 3,
+    "wealth": 3,
+    "career": 5,
+    "protection": 2,
+    "intuitionSpirit": 2,
+    "clarityFocus": 4
+  },
+  {
+    "name": "Jade",
+    "shortDescription": "Luck, harmony, abundance, longevity, wisdom",
+    "love": 3,
+    "wealth": 4,
+    "career": 3,
+    "protection": 3,
+    "intuitionSpirit": 3,
+    "clarityFocus": 2
+  },
+  {
+    "name": "Tiger's eye",
+    "shortDescription": "Confidence, courage, focus, grounding, decision-making",
+    "love": 2,
+    "wealth": 4,
+    "career": 5,
+    "protection": 3,
+    "intuitionSpirit": 3,
+    "clarityFocus": 4
+  },
+  {
+    "name": "Moonstone",
+    "shortDescription": "Intuition, feminine energy, emotional balance, new beginnings",
+    "love": 5,
+    "wealth": 2,
+    "career": 2,
+    "protection": 2,
+    "intuitionSpirit": 5,
+    "clarityFocus": 2
+  },
+  {
+    "name": "Labradorite",
+    "shortDescription": "Intuition, magic, transformation, protection, awakening",
+    "love": 2,
+    "wealth": 2,
+    "career": 3,
+    "protection": 5,
+    "intuitionSpirit": 5,
+    "clarityFocus": 3
+  },
+  {
+    "name": "Pyrite",
+    "shortDescription": "Wealth, manifestation, confidence, abundance (money stone)",
+    "love": 1,
+    "wealth": 5,
+    "career": 4,
+    "protection": 3,
+    "intuitionSpirit": 1,
+    "clarityFocus": 3
+  },
+  {
+    "name": "Selenite",
+    "shortDescription": "Cleansing, clarity, peace, connecting to higher guidance",
+    "love": 2,
+    "wealth": 1,
+    "career": 2,
+    "protection": 3,
+    "intuitionSpirit": 5,
+    "clarityFocus": 4
+  },
+  {
+    "name": "Fluorite",
+    "shortDescription": "Focus, learning, mental clarity, order, stress relief",
+    "love": 2,
+    "wealth": 2,
+    "career": 3,
+    "protection": 2,
+    "intuitionSpirit": 3,
+    "clarityFocus": 5
+  }
+]

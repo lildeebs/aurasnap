@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "aurasnap",
+    "slug": "aurasnap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/aurasnap-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FDFCF8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "deploymentTarget": "16.0"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow AuraSnap to access your camera."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
